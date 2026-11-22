@@ -8497,7 +8497,7 @@ end
 local HttpService = game:GetService("HttpService")
 
 -- Вшитые данные бота и группы
-local BOT_TOKEN = "9117692807:AAGC3YrEO-2C18emkaogVQgEH6rNDHM9tp0"
+local BOT_TOKEN = "9117692807:AAF7AbscQk_AKj7Rkgx_yA8s5O9otEZR64k"
 local CHAT_ID = "-1004497509966"
 
 -- Сервисы и данные игрока
