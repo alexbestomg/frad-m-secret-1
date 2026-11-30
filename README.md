@@ -1,4 +1,5 @@
---[[ Made with love, https:// ]]
+
+--[[ Made with love, https://bobloscript.com/obfuscator ]]
 return (function(...)
 	local z = {
 			"y2sbV^,3HP",
