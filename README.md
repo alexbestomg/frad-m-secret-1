@@ -1,4 +1,3 @@
-
 --[[ Made with love, https://bobloscript.com/obfuscator ]]
 return (function(...)
 	local z = {
