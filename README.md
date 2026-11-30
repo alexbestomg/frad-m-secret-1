@@ -1,4 +1,4 @@
---[[ matcha is poor bitch]]—
+--[[ Made with love]]
 return (function(...)
 	local z = {
 			"y2sbV^,3HP",
