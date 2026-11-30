@@ -1,4 +1,4 @@
---[[ Made with love]]
+--[[ Made with love, https:// ]]
 return (function(...)
 	local z = {
 			"y2sbV^,3HP",
